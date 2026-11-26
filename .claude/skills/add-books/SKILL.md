@@ -40,6 +40,12 @@ Turn each photo into an entry in `_data/books.json` with a cover, using `_bin/ad
      file) and make sure it's the right book, the right volume, and a French edition
      when one exists. Wrong cover → delete the file and re-run with `--cover-url` or
      `--isbn`. Cover lookup order is ISBN via decitre.fr, then DuckDuckGo images.
+     Both can fail (Decitre sits behind a Cloudflare challenge, DuckDuckGo rate-limits):
+     search amazon.fr instead (`/s?k=<title author>&i=stripbooks`) and pass the full-size
+     image, `https://m.media-amazon.com/images/I/<id>.jpg` (drop the `._AC_…_` suffix),
+     with `--cover-url`. Pick the same edition as the photo (e.g. Totem vs grand format).
+     A 3D mockup (spine visible) → straighten the front face (Pillow `Image.transform` with
+     `Image.QUAD` on its 4 corners) and pass it with `--cover-file`.
    - No cover found anywhere → `--cover-file <photo>` with the user's photo, cropped.
 
 4. **Lint**: run `_bin/lint_books` (schema validation, cover files exist and are 300 px
