@@ -1,5 +1,44 @@
 [
   {
+    "title": "L'Œil de la veuve du chaos",
+    "series": "Dungeon Crawler Carl",
+    "authors": [
+      "Matt Dinniman"
+    ],
+    "rating": 4,
+    "volume": "6/7",
+    "comment": "Toujours le bazar, toujours en chaos, et j'en redemande",
+    "date": "2026-11",
+    "fiction": true,
+    "cover": "/assets/books/dungeon-crawler-carl-6.jpg",
+    "format": "print"
+  },
+  {
+    "title": "Les Vacances d'un serial killer",
+    "authors": [
+      "Nadine Monfils"
+    ],
+    "rating": 3,
+    "comment": "Se lit vite, distrayant, je m'attendais à plus de surprise",
+    "date": "2026-11",
+    "fiction": true,
+    "cover": "/assets/books/les-vacances-d-un-serial-killer.jpg",
+    "format": "print"
+  },
+  {
+    "title": "Lonesome Dove",
+    "authors": [
+      "Larry McMurtry"
+    ],
+    "rating": 4,
+    "volume": "2/2",
+    "comment": "Toujours aussi bien, même si choquant de voir des héros mourir",
+    "date": "2026-11",
+    "fiction": true,
+    "cover": "/assets/books/lonesome-dove-2.jpg",
+    "format": "print"
+  },
+  {
     "title": "Une brève histoire de l'économie",
     "authors": [
       "Daniel Cohen"
