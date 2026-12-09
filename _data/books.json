@@ -18,7 +18,7 @@
       "Jodi Taylor"
     ],
     "rating": 3,
-    "volume": "1/2",
+    "volume": "1",
     "comment": "Young adult, agréable et facile à lire, avec de bons petits traits d'humour. Mais les paradoxes temporels ne sont pas du tout expliqués, il y a des failles de partout. Je ne pense pas lire la suite.",
     "date": "2026-12",
     "fiction": true,
@@ -32,7 +32,7 @@
       "Matt Dinniman"
     ],
     "rating": 4,
-    "volume": "6/7",
+    "volume": "6",
     "comment": "Toujours le bazar, toujours en chaos, et j'en redemande",
     "date": "2026-11",
     "fiction": true,
@@ -57,7 +57,7 @@
       "Larry McMurtry"
     ],
     "rating": 4,
-    "volume": "2/2",
+    "volume": "2",
     "comment": "Toujours aussi bien, même si choquant de voir des héros mourir",
     "date": "2026-11",
     "fiction": true,
@@ -83,7 +83,7 @@
       "Matt Dinniman"
     ],
     "rating": 4,
-    "volume": "5/7",
+    "volume": "5",
     "comment": "Relecture, mais en français",
     "date": "2026-10",
     "fiction": true,
@@ -97,7 +97,7 @@
       "Matt Dinniman"
     ],
     "rating": 4,
-    "volume": "4/7",
+    "volume": "4",
     "comment": "Relecture, mais en français",
     "date": "2026-09",
     "fiction": true,
@@ -136,7 +136,7 @@
       "Nicholas Eames"
     ],
     "rating": 2,
-    "volume": "2/2",
+    "volume": "2",
     "comment": "Vraiment pas de surprise, presqu'un peu bête, creux. J'ai vraiment eu du mal à le finir",
     "date": "2026-09",
     "fiction": true,
@@ -162,7 +162,7 @@
       "Nicholas Eames"
     ],
     "rating": 3,
-    "volume": "1/2",
+    "volume": "1",
     "comment": "On me l'avait bien vendu, mais les personnages, d'anciens héros, bof, mais ça marche quand-même",
     "date": "2026-08",
     "fiction": true,
@@ -176,7 +176,7 @@
       "Blake Crouch"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "date": "2026-08",
     "fiction": true,
     "cover": "/assets/books/wayward-pines-3.jpg",
@@ -189,7 +189,7 @@
       "Blake Crouch"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "date": "2026-08",
     "fiction": true,
     "cover": "/assets/books/wayward-pines-2.jpg",
@@ -202,7 +202,7 @@
       "Blake Crouch"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Je ne voyais pas comment l'auteur allait écrire un tome 2 et 3, mais tout se tient. Haletant (surtout ce 1er tome)",
     "date": "2026-08",
     "fiction": true,
@@ -228,7 +228,7 @@
       "Gabriel Katz"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "date": "2026-08",
     "fiction": true,
     "cover": "/assets/books/le-puits-des-memoires-3.jpg",
@@ -241,7 +241,7 @@
       "Gabriel Katz"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "date": "2026-08",
     "fiction": true,
     "cover": "/assets/books/le-puits-des-memoires-2.jpg",
@@ -254,7 +254,7 @@
       "Gabriel Katz"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "De l'aventure ! Ok, la perte de mémoire est facile, mais justifiée après. Vraiment pas mal.",
     "date": "2026-08",
     "fiction": true,
@@ -293,7 +293,7 @@
       "Matt Dinniman"
     ],
     "rating": 4,
-    "volume": "3/7",
+    "volume": "3",
     "comment": "Relecture, mais en français",
     "date": "2026-07",
     "fiction": true,
@@ -307,7 +307,7 @@
       "Matt Dinniman"
     ],
     "rating": 4,
-    "volume": "2/7",
+    "volume": "2",
     "comment": "Relecture, mais en français",
     "date": "2026-07",
     "fiction": true,
@@ -344,7 +344,7 @@
       "Larry McMurtry"
     ],
     "rating": 5,
-    "volume": "1/2",
+    "volume": "1",
     "comment": "Ces personnages, l'humour, l'ambiance. Tout est bon !",
     "date": "2026-06",
     "fiction": true,
@@ -357,7 +357,7 @@
       "Zogarth"
     ],
     "rating": 2,
-    "volume": "1/?",
+    "volume": "1",
     "comment": "LitRPG, mais creux. Je mets 2 sur 5 pour la progression. C'est un sous Dungeon Crawler Carl. Je ne lirai pas la suite. C'est mou, mal décrit, pas inventif, mal raconté",
     "date": "2026-06",
     "fiction": true,
@@ -558,7 +558,7 @@
       "Becky Chambers"
     ],
     "rating": 4,
-    "volume": "3/4",
+    "volume": "3",
     "comment": "Toujours aussi bien cette auteure",
     "date": "2026-03",
     "fiction": true,
@@ -584,7 +584,7 @@
       "Matt Dinniman"
     ],
     "rating": 4,
-    "volume": "5/7",
+    "volume": "5",
     "comment": "C'est toujours aussi gore, des traits d'humour. Je ne me souvenais plus de qui était qui. Mais l'aventure continue. Next level !",
     "date": "2026-02",
     "fiction": true,
@@ -598,7 +598,7 @@
       "Andrzej Sapkowski"
     ],
     "rating": 4,
-    "volume": "1/8",
+    "volume": "1",
     "comment": "Je me suis un peu perdu, mais ça accompagne bien les sorties longues de running.",
     "date": "2026-01",
     "fiction": true,
@@ -612,7 +612,7 @@
       "Patrick Rothfuss"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "comment": "Je me doutais que ça n'allait pas finir là. Hélas, on dirait que l'auteur ne veut pas continuer/finir l'aventure ! Trop de pistes ouvertes.",
     "date": "2026-01",
     "fiction": true,
@@ -664,7 +664,7 @@
       "Patrick Rothfuss"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "date": "2025-12",
     "fiction": true,
     "cover": "/assets/books/chronique-du-tueur-de-roi-2.jpg",
@@ -714,7 +714,7 @@
       "Christina Larmer"
     ],
     "rating": 4,
-    "volume": "1/6",
+    "volume": "1",
     "comment": "Cozy mystery sympa",
     "date": "2025-11",
     "fiction": true,
@@ -728,7 +728,7 @@
       "Patrick Rothfuss"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "C'est intriguant. L'histoire d'un ancien héros qui ne le semble plus. Prenant, malgré le côté enfant parfait, petit génie.",
     "date": "2025-11",
     "fiction": true,
@@ -767,7 +767,7 @@
       "Andrzej Sapkowski"
     ],
     "rating": 4,
-    "volume": "0/8",
+    "volume": "0",
     "comment": "Découvertes de The Witcher. Une sorte de Dexter guerrier-mage",
     "date": "2025-10",
     "fiction": true,
@@ -794,7 +794,7 @@
       "Becky Chambers"
     ],
     "rating": 5,
-    "volume": "2/4",
+    "volume": "2",
     "comment": "La suite, cette fois avec l'IA qui vient posséder un corps. Top dans les interrogations, les personages, les relations.",
     "date": "2025-10",
     "fiction": true,
@@ -834,7 +834,7 @@
       "Jean-Philippe Jaworski"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "comment": "La presque fin. C'est long, c'est confus par moment. Mais avec style et vieux français !",
     "date": "2025-09",
     "fiction": true,
@@ -908,7 +908,7 @@
       "Pierre Raufast"
     ],
     "rating": 3,
-    "volume": "3/3",
+    "volume": "3",
     "comment": "En fin de compte, je trouve ça très léger, presque gamin par moment. Pas de révélation dingue",
     "date": "2025-08",
     "fiction": true,
@@ -922,7 +922,7 @@
       "Becky Chambers"
     ],
     "rating": 5,
-    "volume": "1/4",
+    "volume": "1",
     "comment": "Oh que c'est bien. Le monde, les interactions, l'empathie dans les situations. J'ai adoré.",
     "date": "2025-08",
     "fiction": true,
@@ -961,7 +961,7 @@
       "Brandon Sanderson"
     ],
     "rating": 4,
-    "volume": "1/4",
+    "volume": "1",
     "comment": "Le mystère global est intéressant. Le reste n'est pas hyper complexe. Young-adult SF ?",
     "date": "2025-08",
     "fiction": true,
@@ -975,7 +975,7 @@
       "Pierre Raufast"
     ],
     "rating": 3,
-    "volume": "2/3",
+    "volume": "2",
     "date": "2025-08",
     "fiction": true,
     "cover": "/assets/books/la-trilogie-baryonique-2.jpg",
@@ -988,7 +988,7 @@
       "Pierre Raufast"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Léger, mais ça m'a emmené.\nJe dirai de la 'young-adult' SF, car pas bien compliqué, pas très profond.",
     "date": "2025-08",
     "fiction": true,
@@ -1015,7 +1015,7 @@
       "Becky Chambers"
     ],
     "rating": 4,
-    "volume": "2/2",
+    "volume": "2",
     "comment": "Toujours bien, Becky Chambers. C'est doux, c'est bon. Un petit voyage",
     "date": "2025-07",
     "fiction": true,
@@ -1054,7 +1054,7 @@
       "Jean-Philippe Jaworski"
     ],
     "rating": 5,
-    "volume": "2/3",
+    "volume": "2",
     "comment": "Oh que c'est bon ! On retrouve Don Benvenuto, le tueur sarcastique. Super bien écrit, comme toujours. Génial !",
     "date": "2025-07",
     "fiction": true,
@@ -1068,7 +1068,7 @@
       "Matt Dinniman"
     ],
     "rating": 4,
-    "volume": "4/7",
+    "volume": "4",
     "date": "2025-07",
     "fiction": true,
     "cover": "/assets/books/dungeon-crawler-carl-4.jpg",
@@ -1081,7 +1081,7 @@
       "Matt Dinniman"
     ],
     "rating": 4,
-    "volume": "3/7",
+    "volume": "3",
     "date": "2025-06",
     "fiction": true,
     "cover": "/assets/books/dungeon-crawler-carl-3.jpg",
@@ -1094,7 +1094,7 @@
       "Matt Dinniman"
     ],
     "rating": 4,
-    "volume": "2/7",
+    "volume": "2",
     "comment": "Toujours bien",
     "date": "2025-06",
     "fiction": true,
@@ -1108,7 +1108,7 @@
       "Matt Dinniman"
     ],
     "rating": 4,
-    "volume": "1/7",
+    "volume": "1",
     "comment": "De la LitRPG: on suit un héros qui level up comme dans un jeu de rôle, avec des PNJ, des quêtes, et des monstres. Très sympa, car on voit les PJ découvrir le monde.",
     "date": "2025-06",
     "fiction": true,
@@ -1122,7 +1122,7 @@
       "James S. A. Corey"
     ],
     "rating": 4,
-    "volume": "9/9",
+    "volume": "9",
     "comment": "La conclusion, la fin de l'histoire.\nPas une grosse surprise, un peu abscons.\nNeuf tomes, sacré histoire.",
     "date": "2025-05",
     "fiction": true,
@@ -1160,7 +1160,7 @@
       "Becky Chambers"
     ],
     "rating": 5,
-    "volume": "1/2",
+    "volume": "1",
     "comment": "Vraiment pas mal. Court et intriguant.\nLa rencontre avec un robot, et du héros qui a tout, mais est insatisfait.\nJ'aimerais lire ce que l'auteure a écrit d'autres.",
     "date": "2025-04",
     "fiction": true,
@@ -1211,7 +1211,7 @@
       "Anonyme"
     ],
     "rating": 4,
-    "volume": "2/10",
+    "volume": "2",
     "comment": "Encore plus que le 1er. Là, on est direct dans le bain. La fin bien fun. Mais je ne vois pas ce qu'il y aura dans les suivants.",
     "date": "2025-04",
     "fiction": true,
@@ -1225,7 +1225,7 @@
       "Tom Sharpe"
     ],
     "rating": 4,
-    "volume": "3/5",
+    "volume": "3",
     "comment": "Je me fais à l'humour. C'est plutôt n'importe quoi, mais c'est ce qui est drôle !",
     "date": "2025-04",
     "fiction": true,
@@ -1278,7 +1278,7 @@
       "Anonyme"
     ],
     "rating": 4,
-    "volume": "1/10",
+    "volume": "1",
     "comment": "Tarantino fantastique. Ça flingue, ça étripe !\nCe commentaire Amazon résume bien: \"bars miteux, tueurs à gages, moines Shaolin et vampires\"",
     "date": "2025-03",
     "fiction": true,
@@ -1292,7 +1292,7 @@
       "David Eddings"
     ],
     "rating": 3,
-    "volume": "2/5",
+    "volume": "2",
     "comment": "Déjà lu aussi",
     "date": "2025-02",
     "fiction": true,
@@ -1306,7 +1306,7 @@
       "David Eddings"
     ],
     "rating": 3,
-    "volume": "1/5",
+    "volume": "1",
     "comment": "Déjà lu. C'est quand tu arrives à prédire la scène suivante que tu te souviens avoir déjà lu le livre. 3/5, car peu de surprise de ce fait.",
     "date": "2025-02",
     "fiction": true,
@@ -1320,7 +1320,7 @@
       "Tom Sharpe"
     ],
     "rating": 4,
-    "volume": "2/5",
+    "volume": "2",
     "comment": "Toujours un peu cinglé, cru. Mais ça marche !",
     "date": "2025-02",
     "fiction": true,
@@ -1359,7 +1359,7 @@
       "Tom Sharpe"
     ],
     "rating": 4,
-    "volume": "1/5",
+    "volume": "1",
     "comment": "Ça commençait mal, trop gras, puis les situations sont devenus bien rigolotes, et je me suis bien amusé !",
     "date": "2025-01",
     "fiction": true,
@@ -1385,7 +1385,7 @@
       "Feldrik Rivat"
     ],
     "rating": 4,
-    "volume": "2/2",
+    "volume": "2",
     "comment": "La suite et la fin. J'ai enfin compris ce qui était abscond dans le 1er tome. Un peu confus par moment, mais bon style.",
     "date": "2024-12",
     "fiction": true,
@@ -1448,7 +1448,7 @@
       "James S. A. Corey"
     ],
     "rating": 4,
-    "volume": "8/9",
+    "volume": "8",
     "comment": "L'aventure continue. Pas mal de suspense. J'espère que le dernier tome sera à la hauteur.",
     "date": "2024-11",
     "fiction": true,
@@ -1512,7 +1512,7 @@
       "Jean-Philippe Jaworski"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Histoire de chevaliers, de tournois et de complots. La magie est juste soupçonnée.\nC'est donc très chevaleresque, et on est du côté des chevaliers, et pas des gueux.\nLe vocabulaire est très riche, et j'ai presque découvert un mot par page (je pensais que les mots étaient inventés pour l'occasion, et bien même pas !).",
     "date": "2024-10",
     "fiction": true,
@@ -1634,7 +1634,7 @@
       "James S. A. Corey"
     ],
     "rating": 4,
-    "volume": "7/9",
+    "volume": "7",
     "comment": "Toujours bien, j'aime suivre l'équipage, et le monde qui évolue dans des directions dingues.",
     "date": "2024-08",
     "fiction": true,
@@ -1709,7 +1709,7 @@
       "James S. A. Corey"
     ],
     "rating": 4,
-    "volume": "6/9",
+    "volume": "6",
     "comment": "Je prends assez de plaisir à lire la suite, l'évolution du monde de The Expanse.\nJe lirai la suite, pas trop rapproché, mais avec plaisir.",
     "date": "2024-06",
     "fiction": true,
@@ -1735,7 +1735,7 @@
       "Brandon Sanderson"
     ],
     "rating": 3,
-    "volume": "2/10",
+    "volume": "2",
     "comment": "Toujours pas mal. Je le trouve toujours un peu \"doux\". Je préfère quand c'est plus dark.\nIl faut que je lise la suite maintenant... :)",
     "date": "2024-04",
     "fiction": true,
@@ -1793,7 +1793,7 @@
       "Brandon Sanderson"
     ],
     "rating": 3,
-    "volume": "1/10",
+    "volume": "1",
     "comment": "Bien, entrainant. Peut-être un poil pas assez dark pour moi.",
     "date": "2024-03",
     "urls": [
@@ -1879,7 +1879,7 @@
       "James S. A. Corey"
     ],
     "rating": 3,
-    "volume": "5/9",
+    "volume": "5",
     "comment": "Sympa, même si un peu longuet par moment.",
     "date": "2024-01",
     "fiction": true,
@@ -1893,7 +1893,7 @@
       "James S. A. Corey"
     ],
     "rating": 4,
-    "volume": "4/9",
+    "volume": "4",
     "date": "2023-12",
     "fiction": true,
     "cover": "/assets/books/the-expanse-4.jpg",
@@ -1906,7 +1906,7 @@
       "James S. A. Corey"
     ],
     "rating": 4,
-    "volume": "3/9",
+    "volume": "3",
     "date": "2023-11",
     "fiction": true,
     "cover": "/assets/books/the-expanse-3.jpg",
@@ -1946,7 +1946,7 @@
       "James S. A. Corey"
     ],
     "rating": 4,
-    "volume": "2/9",
+    "volume": "2",
     "date": "2023-10",
     "fiction": true,
     "cover": "/assets/books/the-expanse-2.jpg",
@@ -1985,7 +1985,7 @@
       "Steven Erikson"
     ],
     "rating": 4,
-    "volume": "3/8",
+    "volume": "3",
     "comment": "Dans le T3, je me suis bien amusé. Il faut \"découvrir\" l'humour.\n1100 pages, je mets \"des mois\" pour en lire un !",
     "date": "2023-09",
     "fiction": true,
@@ -2011,7 +2011,7 @@
       "James S. A. Corey"
     ],
     "rating": 4,
-    "volume": "1/9",
+    "volume": "1",
     "comment": "C'est vraiment bien !",
     "date": "2023-09",
     "fiction": true,
@@ -2025,7 +2025,7 @@
       "Guillaume Chamanadjian"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "date": "2023-08",
     "fiction": true,
     "cover": "/assets/books/capitale-du-sud-3.jpg",
@@ -2062,7 +2062,7 @@
       "Steven Erikson"
     ],
     "rating": 4,
-    "volume": "2/8",
+    "volume": "2",
     "comment": "C'est long, assez dur à lire, mais la récompense est là.",
     "date": "2023-08",
     "fiction": true,
@@ -2076,7 +2076,7 @@
       "Tamsyn Muir"
     ],
     "rating": 3,
-    "volume": "2/3",
+    "volume": "2",
     "comment": "Je n'ai pas tout compris dans ce tome, avec des sortes de retours en arrière. Déçu.",
     "date": "2023-08",
     "fiction": true,
@@ -2172,7 +2172,7 @@
       "Tamsyn Muir"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Vraiment sympa ! L'univers, le côté un peu perdu. Original !",
     "date": "2023-05",
     "urls": [
@@ -2189,7 +2189,7 @@
       "Guillaume Chamanadjian"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "date": "2023-03",
     "fiction": true,
     "cover": "/assets/books/capitale-du-sud-2.jpg",
@@ -2202,7 +2202,7 @@
       "Steven Erikson"
     ],
     "rating": 4,
-    "volume": "1/8",
+    "volume": "1",
     "comment": "Gros pavé de fantaisie. Annoncé comme très complexe, et c'est plutôt vrai.\nJ'ai réussi à suivre les nombreux personnages grâce à l'index de fin en plusieurs pages.",
     "date": "2023-03",
     "urls": [
@@ -2258,7 +2258,7 @@
       "Guillaume Chamanadjian"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Bien, belle histoire, se lit bien.",
     "date": "2023-02",
     "urls": [
@@ -2479,7 +2479,7 @@
       "Feldrik Rivat"
     ],
     "rating": 5,
-    "volume": "1/2",
+    "volume": "1",
     "comment": "Super histoire en 188x, du mystère, un poil de steampunk, perso super, style genial.\nJe vais lire la 2ème partie !",
     "date": "2022-09",
     "fiction": true,
@@ -2746,7 +2746,7 @@
       "N.K. Jemisin"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "comment": "Clos la trilogie, avec des explications. Je n'ai pas tout compris, mais ça se tient et c'était pas mal.",
     "date": "2022-04",
     "fiction": true,
@@ -2947,7 +2947,7 @@
       "N.K. Jemisin"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "date": "2021-11",
     "fiction": true,
     "cover": "/assets/books/la-cinquieme-saison-les-livres-de-la-terre-fracturee-2.jpg",
@@ -2960,7 +2960,7 @@
       "N.K. Jemisin"
     ],
     "rating": 5,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Très bien",
     "date": "2021-11",
     "urls": [
@@ -3090,7 +3090,7 @@
       "Joe Abercrombie"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "2",
     "date": "2021-09",
     "fiction": true,
     "cover": "/assets/books/la-moitie-dun-monde-3.jpg",
@@ -3103,7 +3103,7 @@
       "Joe Abercrombie"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "1",
     "comment": "Pas mal !",
     "date": "2021-09",
     "fiction": true,
@@ -3117,7 +3117,7 @@
       "Joe Abercrombie"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "date": "2021-09",
     "fiction": true,
     "cover": "/assets/books/la-moitie-dune-guerre-3.jpg",
@@ -3166,7 +3166,7 @@
       "Joe Abercrombie"
     ],
     "rating": 5,
-    "volume": "3/3",
+    "volume": "3",
     "date": "2021-08",
     "fiction": true,
     "cover": "/assets/books/derniere-querelle-3.jpg",
@@ -3179,7 +3179,7 @@
       "Joe Abercrombie"
     ],
     "rating": 5,
-    "volume": "2/3",
+    "volume": "2",
     "date": "2021-07",
     "fiction": true,
     "cover": "/assets/books/deraison-et-sentiments-2.jpg",
@@ -3192,7 +3192,7 @@
       "Joe Abercrombie"
     ],
     "rating": 5,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Énorme. C'est Dark Fantasy. Ça se lit très bien. C'est ❤️",
     "date": "2021-06",
     "fiction": true,
@@ -3241,7 +3241,7 @@
       "Stephen Baxter"
     ],
     "rating": 3,
-    "volume": "2/2",
+    "volume": "2",
     "comment": "Moui, j'attendais beaucoup, pourtant ça se lit. Un peu trop abstrait.\nMais il y a une sorte de fin quand-même.\nC'est censé être la suite du Tome 1, mais aucun rapport à part le héros, mais ça pourrait être un livre séparé.",
     "date": "2021-05",
     "fiction": true,
@@ -3397,7 +3397,7 @@
       "Laurent Genefort"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "date": "2020-10",
     "fiction": true,
     "cover": "/assets/books/spire-3.jpg",
@@ -3422,7 +3422,7 @@
       "Laurent Genefort"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "date": "2020-09",
     "fiction": true,
     "cover": "/assets/books/spire-2.jpg",
@@ -3435,7 +3435,7 @@
       "Laurent Genefort"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "La création d'une compagnie spatiale.\nSa déchéance dans le T2.\nL'auteur va très vite sur certains passages, assez expéditif.",
     "date": "2020-09",
     "fiction": true,
@@ -3485,7 +3485,7 @@
       "Robert Charles Wilson"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "date": "2020-07",
     "fiction": true,
     "cover": "/assets/books/vortex-3.jpg",
@@ -3498,7 +3498,7 @@
       "Robert Charles Wilson"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "date": "2020-07",
     "fiction": true,
     "cover": "/assets/books/axis-spin-2.jpg",
@@ -3536,7 +3536,7 @@
       "Robert Charles Wilson"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "C'est bien, mais les tomes T2 et T3 sont différents du Tome 1 (découverte de la protection autour de la Terre).\nTome 1 : Les robots d'une civilisation ont entouré la Terre pour la forcer à survivre.\nTome 2 : La fuite de certains humains 4ème âge. Les humains ont créé un enfant qui pourrait communiquer avec les robots.\nTome 3 : Aller-retour 10.000 ans avec une sorte de boucle temporelle.",
     "date": "2020-06",
     "fiction": true,
@@ -3589,7 +3589,7 @@
       "Stephen Baxter"
     ],
     "rating": 3,
-    "volume": "1/2",
+    "volume": "1",
     "comment": "C'est pas mal, mais un poil tiré par les cheveux sur les principes scientifiques (l'auteur en fait trop).\nJe ne sais pas où ça va. C'est un peu long.",
     "date": "2020-04",
     "fiction": true,
@@ -3627,7 +3627,7 @@
       "Liu Cixin"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Pas mal, un peu long. Ça prèpare bien le tome 2 que j'ai déjà lu.",
     "date": "2020-03",
     "fiction": true,
@@ -3822,7 +3822,7 @@
       "Liu Cixin"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "comment": "Je me suis rendu compte que j'ai lu le tome 2 avant le tome 1.",
     "date": "2019-09",
     "fiction": true,
@@ -4168,7 +4168,7 @@
       "Peter F. Hamilton"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "date": "2018-03",
     "fiction": true,
     "cover": "/assets/books/greg-mandel-3.jpg",
@@ -4194,7 +4194,7 @@
       "Peter F. Hamilton"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "date": "2018-02",
     "fiction": true,
     "cover": "/assets/books/greg-mandel-2.jpg",
@@ -4219,7 +4219,7 @@
       "Peter F. Hamilton"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "De la bonne SF, bien décrite, avec des pouvoirs Psy de SF.\nLong de lire les 3 tomes à la suite, ~1200 pages.",
     "date": "2018-01",
     "fiction": true,
@@ -4355,7 +4355,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "15/15",
+    "volume": "15",
     "date": "2016-12",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-15.jpg",
@@ -4368,7 +4368,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "14/15",
+    "volume": "14",
     "date": "2016-12",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-14.jpg",
@@ -4381,7 +4381,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "13/15",
+    "volume": "13",
     "date": "2016-12",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-13.jpg",
@@ -4394,7 +4394,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "12/15",
+    "volume": "12",
     "date": "2016-12",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-12.jpg",
@@ -4407,7 +4407,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "11/15",
+    "volume": "11",
     "date": "2016-12",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-11.jpg",
@@ -4420,7 +4420,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "10/15",
+    "volume": "10",
     "date": "2016-12",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-10.jpg",
@@ -4433,7 +4433,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "9/15",
+    "volume": "9",
     "date": "2016-12",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-9.jpg",
@@ -4446,7 +4446,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "8/15",
+    "volume": "8",
     "date": "2016-11",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-8.jpg",
@@ -4459,7 +4459,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "7/15",
+    "volume": "7",
     "date": "2016-11",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-7.jpg",
@@ -4472,7 +4472,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "6/15",
+    "volume": "6",
     "date": "2016-11",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-6.jpg",
@@ -4485,7 +4485,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "5/15",
+    "volume": "5",
     "date": "2016-11",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-5.jpg",
@@ -4498,7 +4498,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "4/15",
+    "volume": "4",
     "date": "2016-11",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-4.jpg",
@@ -4511,7 +4511,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "3/15",
+    "volume": "3",
     "date": "2016-11",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-3.jpg",
@@ -4524,7 +4524,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 4,
-    "volume": "2/15",
+    "volume": "2",
     "date": "2016-11",
     "fiction": true,
     "cover": "/assets/books/miles-vorkosigan-2.jpg",
@@ -4537,7 +4537,7 @@
       "Lois McMaster Bujold"
     ],
     "rating": 5,
-    "volume": "1/15",
+    "volume": "1",
     "comment": "C'est bon et ça tourne bien.",
     "date": "2016-11",
     "fiction": true,
@@ -4602,7 +4602,7 @@
       "Michel Robert"
     ],
     "rating": 4,
-    "volume": "7/10",
+    "volume": "7",
     "date": "2016-07",
     "fiction": true,
     "cover": "/assets/books/lagent-des-ombres-7.jpg",
@@ -4615,7 +4615,7 @@
       "Michel Robert"
     ],
     "rating": 4,
-    "volume": "6/10",
+    "volume": "6",
     "date": "2016-07",
     "fiction": true,
     "cover": "/assets/books/lagent-des-ombres-6.jpg",
@@ -4628,7 +4628,7 @@
       "Michel Robert"
     ],
     "rating": 4,
-    "volume": "5/10",
+    "volume": "5",
     "date": "2016-07",
     "fiction": true,
     "cover": "/assets/books/lagent-des-ombres-5.jpg",
@@ -4641,7 +4641,7 @@
       "Michel Robert"
     ],
     "rating": 4,
-    "volume": "4/10",
+    "volume": "4",
     "date": "2016-07",
     "fiction": true,
     "cover": "/assets/books/lagent-des-ombres-4.jpg",
@@ -4654,7 +4654,7 @@
       "Michel Robert"
     ],
     "rating": 4,
-    "volume": "3/10",
+    "volume": "3",
     "date": "2016-07",
     "fiction": true,
     "cover": "/assets/books/lagent-des-ombres-3.jpg",
@@ -4667,7 +4667,7 @@
       "Michel Robert"
     ],
     "rating": 4,
-    "volume": "2/10",
+    "volume": "2",
     "date": "2016-07",
     "fiction": true,
     "cover": "/assets/books/lagent-des-ombres-2.jpg",
@@ -4693,7 +4693,7 @@
       "Michel Robert"
     ],
     "rating": 4,
-    "volume": "1/10",
+    "volume": "1",
     "comment": "Fantasy trépidante\nIl a sorti des tomes après les 7 que j'ai lu.",
     "date": "2016-06",
     "fiction": true,
@@ -4838,7 +4838,7 @@
       "Karl Schroeder"
     ],
     "rating": 4,
-    "volume": "2/2",
+    "volume": "2",
     "date": "2015-08",
     "fiction": true,
     "cover": "/assets/books/ventus-2.jpg",
@@ -4851,7 +4851,7 @@
       "Karl Schroeder"
     ],
     "rating": 4,
-    "volume": "1/2",
+    "volume": "1",
     "comment": "Très bon roman « moyen-age/space-op », c'est bien mené, y a de l'aventure.",
     "date": "2015-08",
     "fiction": true,
@@ -5191,7 +5191,7 @@
       "Johan Heliot"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Jules Verne et des résistants luttent contre Napoléon III. C'est du Steampunk bien fait. Ça se lit bien. L'univers est cohérents, les inventions aussi. Du bon !",
     "date": "2014-08",
     "fiction": true,
@@ -5253,7 +5253,7 @@
       "Joe Haldeman"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "date": "2014-05",
     "fiction": true,
     "cover": "/assets/books/forever-free-3.jpg",
@@ -5266,7 +5266,7 @@
       "Joe Haldeman"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "date": "2014-05",
     "fiction": true,
     "cover": "/assets/books/a-separate-war-2.jpg",
@@ -5279,7 +5279,7 @@
       "Joe Haldeman"
     ],
     "rating": 3,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "J'hésitai entre 3 et 4 sur 5, car je suis déçu de la fin de la Guerre éternelle (les dix dernières pages). Je pensais que le retournement final serait mieux ou plus profond. Dommage. La suite est mieux, plus intéressante.",
     "date": "2014-05",
     "urls": [
@@ -5929,7 +5929,7 @@
       "David Brin"
     ],
     "rating": 4,
-    "volume": "6/6",
+    "volume": "6",
     "fiction": true,
     "cover": "/assets/books/redemption-3-cycle-de-lelevation-6.jpg",
     "format": "print"
@@ -5941,7 +5941,7 @@
       "David Brin"
     ],
     "rating": 4,
-    "volume": "5/6",
+    "volume": "5",
     "fiction": true,
     "cover": "/assets/books/redemption-2-cycle-de-lelevation-5.jpg",
     "format": "print"
@@ -5953,7 +5953,7 @@
       "David Brin"
     ],
     "rating": 4,
-    "volume": "4/6",
+    "volume": "4",
     "fiction": true,
     "cover": "/assets/books/redemption-1-4.jpg",
     "format": "print"
@@ -5965,7 +5965,7 @@
       "David Brin"
     ],
     "rating": 4,
-    "volume": "3/6",
+    "volume": "3",
     "fiction": true,
     "cover": "/assets/books/elevation-2-cycle-de-lelevation-3.jpg",
     "format": "print"
@@ -5977,7 +5977,7 @@
       "David Brin"
     ],
     "rating": 4,
-    "volume": "2/6",
+    "volume": "2",
     "fiction": true,
     "cover": "/assets/books/elevation-1-cycle-de-lelevation-2.jpg",
     "format": "print"
@@ -5989,7 +5989,7 @@
       "David Brin"
     ],
     "rating": 4,
-    "volume": "1/6",
+    "volume": "1",
     "comment": "Des hommes et des dauphins (et un singe) se crashent sur une planète, poursuivi par des espèces différentes d'extraterrestres belliqueuses. Pas mal, ils se passent des choses.",
     "fiction": true,
     "cover": "/assets/books/maree-stellaire-cycle-de-lelevation-1.jpg",
@@ -6002,7 +6002,7 @@
       "David Werber"
     ],
     "rating": 2,
-    "volume": "3/3",
+    "volume": "3",
     "fiction": true,
     "cover": "/assets/books/cycle-des-dieux-3.jpg",
     "format": "print"
@@ -6014,7 +6014,7 @@
       "David Werber"
     ],
     "rating": 2,
-    "volume": "2/3",
+    "volume": "2",
     "fiction": true,
     "cover": "/assets/books/cycle-des-dieux-2.jpg",
     "format": "print"
@@ -6026,7 +6026,7 @@
       "David Werber"
     ],
     "rating": 2,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Lu la trilogie, car on m'avait offert le 1er tome.\nPas accroché du tout au style, aux personnages.",
     "fiction": true,
     "cover": "/assets/books/cycle-des-dieux-1.jpg",
@@ -6110,7 +6110,7 @@
       "Peter F. Hamilton"
     ],
     "rating": 4,
-    "volume": "4/4",
+    "volume": "4",
     "fiction": true,
     "cover": "/assets/books/etoile-de-pandore-4.jpg",
     "format": "print"
@@ -6122,7 +6122,7 @@
       "Peter F. Hamilton"
     ],
     "rating": 4,
-    "volume": "3/4",
+    "volume": "3",
     "fiction": true,
     "cover": "/assets/books/etoile-de-pandore-3.jpg",
     "format": "print"
@@ -6134,7 +6134,7 @@
       "Peter F. Hamilton"
     ],
     "rating": 4,
-    "volume": "2/4",
+    "volume": "2",
     "fiction": true,
     "cover": "/assets/books/etoile-de-pandore-2.jpg",
     "format": "print"
@@ -6146,7 +6146,7 @@
       "Peter F. Hamilton"
     ],
     "rating": 5,
-    "volume": "1/4",
+    "volume": "1",
     "comment": "C'est de la bonne SF ça !\nCa tourne bien, c'est riche, l'intrigue est super, les méchants aussi !",
     "fiction": true,
     "cover": "/assets/books/etoile-de-pandore-1.jpg",
@@ -6311,7 +6311,7 @@
       "Jack Campbell"
     ],
     "rating": 4,
-    "volume": "6/6",
+    "volume": "6",
     "fiction": true,
     "cover": "/assets/books/la-flotte-perdue-6.jpg",
     "format": "print"
@@ -6323,7 +6323,7 @@
       "Jack Campbell"
     ],
     "rating": 4,
-    "volume": "5/6",
+    "volume": "5",
     "fiction": true,
     "cover": "/assets/books/la-flotte-perdue-5.jpg",
     "format": "print"
@@ -6335,7 +6335,7 @@
       "Jack Campbell"
     ],
     "rating": 4,
-    "volume": "4/6",
+    "volume": "4",
     "fiction": true,
     "cover": "/assets/books/la-flotte-perdue-4.jpg",
     "format": "print"
@@ -6347,7 +6347,7 @@
       "Jack Campbell"
     ],
     "rating": 4,
-    "volume": "3/6",
+    "volume": "3",
     "fiction": true,
     "cover": "/assets/books/la-flotte-perdue-3.jpg",
     "format": "print"
@@ -6359,7 +6359,7 @@
       "Jack Campbell"
     ],
     "rating": 4,
-    "volume": "2/6",
+    "volume": "2",
     "fiction": true,
     "cover": "/assets/books/la-flotte-perdue-2.jpg",
     "format": "print"
@@ -6371,7 +6371,7 @@
       "Jack Campbell"
     ],
     "rating": 4,
-    "volume": "1/6",
+    "volume": "1",
     "fiction": true,
     "cover": "/assets/books/la-flotte-perdue-1.jpg",
     "format": "print"
@@ -6383,7 +6383,7 @@
       "Pierre Bordage"
     ],
     "rating": 4,
-    "volume": "2/5",
+    "volume": "2",
     "fiction": true,
     "cover": "/assets/books/la-fraternite-du-panca-2.jpg",
     "format": "print"
@@ -6395,7 +6395,7 @@
       "Pierre Bordage"
     ],
     "rating": 4,
-    "volume": "1/5",
+    "volume": "1",
     "comment": "On suit un homme de la confrérie par tome, il se passe des choses, intrigues, combats... Distrayant !",
     "fiction": true,
     "cover": "/assets/books/la-fraternite-du-panca-1.jpg",
@@ -6408,7 +6408,7 @@
       "Kevin J. Anderson"
     ],
     "rating": 4,
-    "volume": "7/7",
+    "volume": "7",
     "fiction": true,
     "cover": "/assets/books/la-saga-des-7-soleils-7.jpg",
     "format": "print"
@@ -6420,7 +6420,7 @@
       "Kevin J. Anderson"
     ],
     "rating": 4,
-    "volume": "6/7",
+    "volume": "6",
     "fiction": true,
     "cover": "/assets/books/la-saga-des-7-soleils-6.jpg",
     "format": "print"
@@ -6432,7 +6432,7 @@
       "Kevin J. Anderson"
     ],
     "rating": 4,
-    "volume": "5/7",
+    "volume": "5",
     "fiction": true,
     "cover": "/assets/books/la-saga-des-7-soleils-5.jpg",
     "format": "print"
@@ -6444,7 +6444,7 @@
       "Kevin J. Anderson"
     ],
     "rating": 4,
-    "volume": "4/7",
+    "volume": "4",
     "fiction": true,
     "cover": "/assets/books/la-saga-des-7-soleils-4.jpg",
     "format": "print"
@@ -6456,7 +6456,7 @@
       "Kevin J. Anderson"
     ],
     "rating": 4,
-    "volume": "3/7",
+    "volume": "3",
     "fiction": true,
     "cover": "/assets/books/la-saga-des-7-soleils-3.jpg",
     "format": "print"
@@ -6468,7 +6468,7 @@
       "Kevin J. Anderson"
     ],
     "rating": 4,
-    "volume": "2/7",
+    "volume": "2",
     "fiction": true,
     "cover": "/assets/books/la-saga-des-7-soleils-2.jpg",
     "format": "print"
@@ -6480,7 +6480,7 @@
       "Kevin J. Anderson"
     ],
     "rating": 4,
-    "volume": "1/7",
+    "volume": "1",
     "fiction": true,
     "cover": "/assets/books/la-saga-des-7-soleils-1.jpg",
     "format": "print"
@@ -6503,7 +6503,7 @@
       "Peter F. Hamilton"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "fiction": true,
     "cover": "/assets/books/vide-en-evolution-3.jpg",
     "format": "print"
@@ -6515,7 +6515,7 @@
       "Peter F. Hamilton"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "fiction": true,
     "cover": "/assets/books/vide-temporel-2.jpg",
     "format": "print"
@@ -6527,7 +6527,7 @@
       "Peter F. Hamilton"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Lu juste après Etoile de Pandore, que j'ai trouvé mieux, ça lasse un poil.",
     "fiction": true,
     "cover": "/assets/books/vide-qui-songe-1.jpg",
@@ -6596,7 +6596,7 @@
       "Tracy Hickman"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "fiction": true,
     "cover": "/assets/books/les-portes-de-la-mort-3.jpg",
     "format": "print"
@@ -6609,7 +6609,7 @@
       "Tracy Hickman"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "fiction": true,
     "cover": "/assets/books/les-portes-de-la-mort-2.jpg",
     "format": "print"
@@ -6622,7 +6622,7 @@
       "Tracy Hickman"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Lu, car j'avais de vieux et bons souvenirs, mais la relecture n'a pas été dingue.",
     "fiction": true,
     "cover": "/assets/books/les-portes-de-la-mort-1.jpg",
@@ -6673,7 +6673,7 @@
       "Orson Scott Card"
     ],
     "rating": 4,
-    "volume": "6/6",
+    "volume": "6",
     "fiction": true,
     "cover": "/assets/books/les-chroniques-dalvin-le-faiseur-6.jpg",
     "format": "print"
@@ -6685,7 +6685,7 @@
       "Orson Scott Card"
     ],
     "rating": 4,
-    "volume": "5/6",
+    "volume": "5",
     "fiction": true,
     "cover": "/assets/books/les-chroniques-dalvin-le-faiseur-5.jpg",
     "format": "print"
@@ -6697,7 +6697,7 @@
       "Orson Scott Card"
     ],
     "rating": 4,
-    "volume": "4/6",
+    "volume": "4",
     "fiction": true,
     "cover": "/assets/books/les-chroniques-dalvin-le-faiseur-4.jpg",
     "format": "print"
@@ -6709,7 +6709,7 @@
       "Orson Scott Card"
     ],
     "rating": 4,
-    "volume": "3/6",
+    "volume": "3",
     "fiction": true,
     "cover": "/assets/books/les-chroniques-dalvin-le-faiseur-3.jpg",
     "format": "print"
@@ -6721,7 +6721,7 @@
       "Orson Scott Card"
     ],
     "rating": 4,
-    "volume": "2/6",
+    "volume": "2",
     "fiction": true,
     "cover": "/assets/books/les-chroniques-dalvin-le-faiseur-2.jpg",
     "format": "print"
@@ -6733,7 +6733,7 @@
       "Orson Scott Card"
     ],
     "rating": 4,
-    "volume": "1/6",
+    "volume": "1",
     "fiction": true,
     "cover": "/assets/books/les-chroniques-dalvin-le-faiseur-1.jpg",
     "format": "print"
@@ -6881,7 +6881,7 @@
       "Arthur C. Clarke"
     ],
     "rating": 4,
-    "volume": "3/3",
+    "volume": "3",
     "fiction": true,
     "cover": "/assets/books/rama-3.jpg",
     "format": "print"
@@ -6893,7 +6893,7 @@
       "Arthur C. Clarke"
     ],
     "rating": 4,
-    "volume": "2/3",
+    "volume": "2",
     "fiction": true,
     "cover": "/assets/books/rama-2.jpg",
     "format": "print"
@@ -6905,7 +6905,7 @@
       "Arthur C. Clarke"
     ],
     "rating": 4,
-    "volume": "1/3",
+    "volume": "1",
     "comment": "Mon premier roman de SF à l'époque !",
     "fiction": true,
     "cover": "/assets/books/rama-1.jpg",

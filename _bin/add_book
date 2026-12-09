@@ -7,7 +7,7 @@
 Add a book to _data/books.json with its cover.
 
 Examples:
-  _bin/add_book --title "La Traque" --series "Le Puits des Mémoires" --volume 1/3 \
+  _bin/add_book --title "La Traque" --series "Le Puits des Mémoires" --volume 1 \
       --author "Gabriel Katz" --rating 4 --date 2026-08 --comment "De l'aventure !"
 
   _bin/add_book --title "Travail" --author "Marie-Anne Dujarier" --non-fiction \
@@ -52,14 +52,10 @@ def slugify(text: str) -> str:
     return text
 
 
-def volume_number(volume: str | None) -> str:
-    return volume.split("/")[0] if volume else ""
-
-
 def cover_slug(title: str, series: str | None, volume: str | None) -> str:
     # Series + volume, else title
     name = series or title
-    return slugify(f"{name} {volume_number(volume)}")
+    return slugify(f"{name} {volume or ''}")
 
 
 def exif_month(photo: Path) -> str:
@@ -169,7 +165,7 @@ def main() -> None:
     p.add_argument("--title", required=True)
     p.add_argument("--subtitle")
     p.add_argument("--series")
-    p.add_argument("--volume", help='e.g. "2/3" or "1/?"')
+    p.add_argument("--volume", help='number only, without the total, e.g. "2"')
     p.add_argument("--author", action="append", default=[], help="repeatable")
     p.add_argument("--rating", type=int, choices=range(1, 6))
     p.add_argument("--comment", default="")
@@ -187,6 +183,8 @@ def main() -> None:
 
     if not args.date and not args.photo:
         p.error("--date or --photo is required")
+    if args.volume and not re.fullmatch(r"[0-9]+", args.volume):
+        p.error('--volume is the volume number only, e.g. "2" (no total)')
     date = args.date or exif_month(args.photo)
 
     book: dict = {"title": args.title}
@@ -207,7 +205,7 @@ def main() -> None:
     book["fiction"] = not args.non_fiction
 
     if not args.no_cover:
-        vol = f"tome {volume_number(args.volume)}" if args.volume else ""
+        vol = f"tome {args.volume}" if args.volume else ""
         query = " ".join(x for x in [args.series or "", vol, args.title, *args.author] if x)
         found = find_cover(args, query)
         if found:

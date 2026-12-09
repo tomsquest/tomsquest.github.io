@@ -93,11 +93,6 @@ def main() -> None:
         if i < RECENT and "date" not in book:
             warn(i, book, "recent entry without date")
 
-        volume = book.get("volume", "")
-        if "/" in volume:
-            num, total = volume.split("/", 1)
-            if total != "?" and int(num) > int(total):
-                error(i, book, f"volume {volume}: number greater than total")
         if "series" in book and book["series"] == book.get("title") and "volume" not in book:
             warn(i, book, "series equals title but no volume")
 

@@ -11,8 +11,8 @@ Turn each photo into an entry in `_data/books.json` with a cover, using `_bin/ad
 ## Workflow
 
 1. **Read every photo** and extract: title, subtitle, series, volume number, authors,
-   fiction / non-fiction. For a series, give the volume as `N/total` (`1/3`) or `N/?`
-   if the series is still open. Look up the real total when unsure.
+   fiction / non-fiction. For a series, give the volume number only (`2`, not `2/3`):
+   the total goes stale when a new volume comes out.
    - `title` is the volume title, `series` the series name (e.g. title "La Traque",
      series "Le Puits des Mémoires"). Standalone book: no `series`.
    - Check the list first: `grep -i "<title or author>" _data/books.json`. Earlier volumes
@@ -30,7 +30,7 @@ Turn each photo into an entry in `_data/books.json` with a cover, using `_bin/ad
 3. **Run `_bin/add_book` once per book** (needs `uv`; deps are inline). Newest book last,
    because each entry is inserted at the top of the list.
    ```bash
-   _bin/add_book --title "Le Fils de la Lune" --series "Le Puits des Mémoires" --volume 2/3 \
+   _bin/add_book --title "Le Fils de la Lune" --series "Le Puits des Mémoires" --volume 2 \
      --author "Gabriel Katz" --rating 4 --date 2026-08 --comment "..."
    ```
    - Non-fiction: `--non-fiction`. Audiobook: `--format audiobook`.

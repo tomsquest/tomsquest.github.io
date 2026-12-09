@@ -11,7 +11,7 @@ Structure with all fields in correct order:
     "series": "",
     "authors": [],
     "rating": 4,
-    "volume": "7/9",
+    "volume": "7",
     "comment": "",
     "date": "2024-08",
     "urls": [],
@@ -39,7 +39,7 @@ gh api "users/tomsquest/repos?per_page=100" --jq '[.[] | select(.owner.type == "
 ### Adding a book
 
 ```shell
-_bin/add_book --title "La Traque" --series "Le Puits des Mémoires" --volume 1/3 \
+_bin/add_book --title "La Traque" --series "Le Puits des Mémoires" --volume 1 \
   --author "Gabriel Katz" --rating 4 --date 2026-08 --comment "De l'aventure !"
 ```
 
