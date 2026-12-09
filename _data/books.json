@@ -1,5 +1,31 @@
 [
   {
+    "title": "Les Champs de la Lune",
+    "authors": [
+      "Catherine Dufour"
+    ],
+    "rating": 4,
+    "comment": "Vraiment intrigant, bien raconté, humain, surprenant.",
+    "date": "2026-12",
+    "fiction": true,
+    "cover": "/assets/books/les-champs-de-la-lune.jpg",
+    "format": "print"
+  },
+  {
+    "title": "La Police du temps",
+    "series": "La Police du temps",
+    "authors": [
+      "Jodi Taylor"
+    ],
+    "rating": 3,
+    "volume": "1/2",
+    "comment": "Young adult, agréable et facile à lire, avec de bons petits traits d'humour. Mais les paradoxes temporels ne sont pas du tout expliqués, il y a des failles de partout. Je ne pense pas lire la suite.",
+    "date": "2026-12",
+    "fiction": true,
+    "cover": "/assets/books/la-police-du-temps-1.jpg",
+    "format": "print"
+  },
+  {
     "title": "L'Œil de la veuve du chaos",
     "series": "Dungeon Crawler Carl",
     "authors": [
