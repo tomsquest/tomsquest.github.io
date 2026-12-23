@@ -1,5 +1,43 @@
 [
   {
+    "title": "Neuromancien",
+    "authors": [
+      "William Gibson"
+    ],
+    "rating": 3,
+    "comment": "Vraiment futuriste pour l'époque, mais je n'ai pas tout compris, donc bof",
+    "date": "2026-12",
+    "fiction": true,
+    "cover": "/assets/books/neuromancien.jpg",
+    "format": "print"
+  },
+  {
+    "title": "Les Rivières de Londres",
+    "series": "Le Dernier Apprenti sorcier",
+    "authors": [
+      "Ben Aaronovitch"
+    ],
+    "rating": 4,
+    "volume": "1",
+    "comment": "facile à lire, mais peu d'émotion : bébé blessé, copine défigurée : rien. Lirais-je les autres ?",
+    "date": "2026-12",
+    "fiction": true,
+    "cover": "/assets/books/le-dernier-apprenti-sorcier-1.jpg",
+    "format": "print"
+  },
+  {
+    "title": "Team Building",
+    "authors": [
+      "Katia Lanero Zamora"
+    ],
+    "rating": 4,
+    "comment": "drôle, original, et tellement vrai coté personnage par moment",
+    "date": "2026-12",
+    "fiction": true,
+    "cover": "/assets/books/team-building.jpg",
+    "format": "print"
+  },
+  {
     "title": "Les Champs de la Lune",
     "authors": [
       "Catherine Dufour"
