@@ -10,6 +10,11 @@ Turn each photo into an entry in `_data/books.json` with a cover, using `_bin/ad
 
 ## Workflow
 
+0. **Update the repo first**, before reading photos or running any script:
+   `git pull --ff-only` on `master`. If it fails (diverged, conflicting local changes),
+   stop and tell the user. If the pull changed this skill, `_bin/` or `_data/README.md`,
+   re-read them: the conventions may have changed.
+
 1. **Read every photo** and extract: title, subtitle, series, volume number, authors,
    fiction / non-fiction. For a series, give the volume number only (`2`, not `2/3`):
    the total goes stale when a new volume comes out.
