@@ -1,5 +1,17 @@
 [
   {
+    "title": "Un gentleman à Moscou",
+    "authors": [
+      "Amor Towles"
+    ],
+    "rating": 5,
+    "comment": "découvert au hasard d'un rayon, et quelle bonne surprise ! C'est tendre, amusant, vivant.",
+    "date": "2026-12",
+    "fiction": true,
+    "cover": "/assets/books/un-gentleman-a-moscou.jpg",
+    "format": "print"
+  },
+  {
     "title": "Neuromancien",
     "authors": [
       "William Gibson"
